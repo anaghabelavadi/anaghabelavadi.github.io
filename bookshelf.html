@@ -7,8 +7,8 @@
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
 		<style>
-			/* Recently read: one horizontal row, newest first; scrolls sideways as it grows */
-			#recent .items.style1 {
+			/* Currently + Recently: one horizontal row each; scrolls sideways as it grows */
+			#current .items.style1, #recent .items.style1 {
 				flex-wrap: nowrap;
 				justify-content: flex-start;
 				overflow-x: auto;
@@ -16,7 +16,7 @@
 				-webkit-overflow-scrolling: touch;
 				padding-bottom: 1rem;
 			}
-			#recent .items.style1 > * {
+			#current .items.style1 > *, #recent .items.style1 > * {
 				flex: 0 0 22rem;
 				width: 22rem;
 				padding: 2.1875rem 2.1875rem 0.1875rem 2.1875rem;
@@ -24,10 +24,10 @@
 				border-left-width: 1px;
 				scroll-snap-align: start;
 			}
-			#recent .items.style1 > *:first-child { border-left-width: 0; margin-left: auto; }
-			#recent .items.style1 > *:last-child { margin-right: auto; }
+			#current .items.style1 > *:first-child, #recent .items.style1 > *:first-child { border-left-width: 0; margin-left: auto; }
+			#current .items.style1 > *:last-child, #recent .items.style1 > *:last-child { margin-right: auto; }
 			@media screen and (max-width: 480px) {
-				#recent .items.style1 > * { flex-basis: 80vw; width: 80vw; padding: 2rem 1.5rem 0.5rem 1.5rem; }
+				#current .items.style1 > *, #recent .items.style1 > * { flex-basis: 80vw; width: 80vw; padding: 2rem 1.5rem 0.5rem 1.5rem; }
 			}
 		</style>
 	</head>
@@ -57,8 +57,8 @@
 			<!-- Currently -->
 			<section class="wrapper style1 align-center" id="current">
 				<div class="inner">
-					<h2>Currently</h2>
-					<p>What I'm reading and listening to at the moment.</p>
+					<h2>Reading Now &amp; Up Next</h2>
+					<p>What I'm reading and listening to at the moment, and what's next in the pile.</p>
 					<div class="items style1 medium onscroll-fade-in">
 						<section>
 							<span class="icon solid style2 major fa-book-open"></span>
@@ -67,8 +67,33 @@
 						</section>
 						<section>
 							<span class="icon solid style2 major fa-book-open"></span>
+							<h3>Tiny Experiments</h3>
+							<p><em>Anne-Laure Le Cunff</em><br />Reading</p>
+						</section>
+						<section>
+							<span class="icon solid style2 major fa-book-open"></span>
 							<h3>The Metamorphosis</h3>
 							<p><em>Franz Kafka</em><br />Reading</p>
+						</section>
+						<section>
+							<span class="icon solid style2 major fa-book-open"></span>
+							<h3>Norwegian Wood</h3>
+							<p><em>Haruki Murakami</em><br />Reading</p>
+						</section>
+						<section>
+							<span class="icon solid style2 major fa-book-open"></span>
+							<h3>Before the Coffee Gets Cold</h3>
+							<p><em>Toshikazu Kawaguchi</em><br />Reading</p>
+						</section>
+						<section>
+							<span class="icon solid style2 major fa-book-open"></span>
+							<h3>Anxious People</h3>
+							<p><em>Fredrik Backman</em><br />Reading</p>
+						</section>
+						<section>
+							<span class="icon solid style2 major fa-book-open"></span>
+							<h3>Kafka on the Shore</h3>
+							<p><em>Haruki Murakami</em><br />Reading</p>
 						</section>
 						<section>
 							<span class="icon solid style2 major fa-headphones"></span>
@@ -110,7 +135,7 @@
 				<hr class="major" />
 			</section>
 
-		<!-- Up Next -->
+		<!-- Up Next (hidden for now: delete this line and the closing comment marker after the section to show it again)
 			<section class="wrapper style1 align-center" id="next">
 				<div class="inner">
 					<h2>Hoping to Pick Up Next</h2>
@@ -166,6 +191,7 @@
 					</div>
 				</div>
 			</section>
+		-->
 
 		</div>
 
