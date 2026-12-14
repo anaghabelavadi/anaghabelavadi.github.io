@@ -166,10 +166,10 @@
                 <header class="major"><h3>Projects</h3></header>
                 <div class="pf-filters" role="group" aria-label="Filter projects by status">
                   <button type="button" class="pf-filter button small is-active" data-filter="all">All</button>
-                  <button type="button" class="pf-filter button small" data-filter="upcoming">Upcoming</button>
                   <button type="button" class="pf-filter button small" data-filter="current">Current</button>
-                  <button type="button" class="pf-filter button small" data-filter="course">Course projects</button>
                   <button type="button" class="pf-filter button small" data-filter="earlier">Earlier</button>
+                  <button type="button" class="pf-filter button small" data-filter="course">Course projects</button>
+                  <button type="button" class="pf-filter button small" data-filter="upcoming">Upcoming</button>
                 </div>
               </div>
               <p class="pf-intro">My long-term goal is a comprehensive assessment of the environmental and social impacts of data centers:
@@ -185,79 +185,6 @@
                 Links row: <a class="pf-link" href="URL"><span class="pf-link-kind">Paper</span> Venue Year</a>
                 (kinds: Paper, Draft, Talk, Poster, Blog). Use <span class="pf-link"> when there is no URL yet.
               -->
-              <article class="pf-card" data-status="upcoming" data-themes="uncertainty" data-color="uncertainty">
-                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
-                <h4>Dependence-aware uncertainty and sensitivity analysis for LCA</h4>
-                <p class="pf-summary">Uncertainty and sensitivity analysis for LCA that respects correlations and mass balances.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>Methods project · In development</em></p>
-                  <p>
-                  Most LCA uncertainty analyses still sample inputs independently, which can break mass balances and
-                  distort comparisons between products. I am developing a statistical framework for uncertainty
-                  propagation and global sensitivity analysis that respects how LCA inputs actually depend on each other:
-                  correlated and non-Gaussian inputs (e.g., copulas), compositional and mass-balance constraints
-                  (e.g., Dirichlet distributions), and joint sensitivity across multiple impact categories. The aim is
-                  a method that preserves physical structure, scales to full LCA models, and tells practitioners when
-                  a comparative conclusion is robust.
-                </p>
-                </details>
-              </article>
-              <article class="pf-card" data-status="upcoming" data-themes="carbon uncertainty" data-color="carbon">
-                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
-                <h4>Cooling energy, cost, and PUE risk across US data centers</h4>
-                <p class="pf-summary">How climate drives cooling energy, PUE and operating cost risk across US climate zones.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>Modeling project · In development</em></p>
-                  <p>
-                  How exposed are data center operating costs to climate? I am modeling how cooling energy responds to
-                  outdoor temperature across US climate zones, and how that propagates to power usage effectiveness (PUE)
-                  and cost. The core chain is simple: cooling energy as a function of temperature, and cost as energy
-                  multiplied by the local electricity price, but combining it with climate variability, warming scenarios,
-                  and regional price differences turns it into a risk model for siting and operating decisions.
-                </p>
-                </details>
-              </article>
-              <article class="pf-card" data-status="upcoming" data-themes="materials" data-color="materials">
-                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
-                <h4>Quantifying the coupled material and water trade-offs of the data center cooling transition</h4>
-                <p class="pf-summary">The water–material trade-off of moving from air to liquid cooling, across six architectures to 2040.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>In development</em></p>
-                  <p>
-                  Rising rack power densities are pushing data centers from air cooling toward rear-door heat exchangers,
-                  direct-to-chip liquid cooling, and immersion. Liquid cooling allows heat to be rejected at higher
-                  temperatures, which can make dry heat rejection feasible and cut on-site water use. But dry coolers need
-                  far more heat transfer surface, and therefore more copper, aluminum, and steel. I am building a parametric
-                  material intensity model across six cooling architectures and five heat rejection equipment classes,
-                  drawing on manufacturer submittal data, Open Compute Project specifications, environmental product
-                  declarations, and first-principles thermal sizing, with Monte Carlo uncertainty and global sensitivity
-                  analysis. Applied across US climate zones and water stress categories, the model maps the water–material
-                  trade-off frontier and projects material demand, in-use stock, and end-of-life availability to 2040.
-                </p>
-                </details>
-              </article>
-              <article class="pf-card" data-status="upcoming" data-themes="materials minerals" data-color="materials">
-                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
-                <h4>Spatially explicit material stocks and end-of-life flows across US data centers</h4>
-                <p class="pf-summary">Facility-resolved dynamic MFA of US data centers, overlaid with water stress, grid carbon and community burden.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>In development · Builds on the 1.C51 team project below</em></p>
-                  <p>
-                  National and global material flow analyses hide where data center materials actually accumulate. This
-                  project builds a facility-resolved dynamic MFA of the US data center fleet, estimating in-place stocks of
-                  copper, aluminum, steel, and selected critical minerals, and projecting end-of-life outflows with
-                  layer-specific lifetimes for IT equipment, mechanical and electrical systems, and building structure.
-                  Facility-level results are intersected with water stress (WRI Aqueduct 4.0), grid carbon intensity
-                  (EPA eGRID), and community environmental burden (CDC Environmental Justice Index) to ask where material is
-                  accumulating, whether recovery capacity exists where retirement waves will arrive, and where those waves
-                  coincide with regions already under environmental stress.
-                </p>
-                </details>
-              </article>
               <article class="pf-card" data-status="current" data-themes="materials minerals" data-color="materials">
                 <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Dynamic material flow analysis of data center hardware and infrastructure</h4>
@@ -359,44 +286,6 @@
                 </p>
                 </details>
               </article>
-              <article class="pf-card" data-status="course" data-themes="" data-color="none">
-                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
-                <h4>Solarskin: venture idea</h4>
-                <p class="pf-summary">Techno-economic analysis and modeling for a solar venture concept.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>[Course, term] · Team venture project · My contribution: techno-economic analysis (TEA) and modeling</em></p>
-                  <p>[Describe the venture idea and what the TEA showed.]</p>
-                </details>
-              </article>
-              <article class="pf-card" data-status="course" data-themes="materials carbon" data-color="materials">
-                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
-                <h4>Environmental burden archetypes of US data centers</h4>
-                <p class="pf-summary">PCA and k-means on ~950 US data centers reveal four archetypes of water, carbon and community burden.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
-                  <p>
-                  We applied PCA and k-means clustering to ~950 US data centers using WRI Aqueduct water risk,
-                  EPA eGRID grid emissions, and CDC Environmental Justice Index data, identifying four archetypes of
-                  combined water, carbon, and community burden.
-                </p>
-                </details>
-              </article>
-              <article class="pf-card" data-status="course" data-themes="materials" data-color="materials">
-                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
-                <h4>Waste-reduction roadmap for Sappi North America</h4>
-                <p class="pf-summary">A cross-industry composting pathway to cut landfill dependence at Sappi’s mills.</p>
-                <details class="pf-more">
-                  <summary>Read more</summary>
-                  <p class="pf-meta"><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
-                  <p>
-                  We analyzed mill waste streams and the operational, regulatory, and partnership constraints behind landfill
-                  dependence, and identified cross-industry composting as the most promising beneficial-use pathway, with a
-                  proposed regional partnership model (see Experience).
-                </p>
-                </details>
-              </article>
               <article class="pf-card" data-status="earlier" data-themes="carbon" data-color="carbon">
                 <div class="pf-tags"><span class="pf-status pf-status-earlier">Earlier</span></div>
                 <h4>Carbon footprinting of semiconductor manufacturing (2023–2025)</h4>
@@ -459,6 +348,117 @@
                   <li>Converted SMILES strings into binary images and modeled them with a combination of convolutional neural networks.</li>
                   <li>Reduced relative error to about 4%, compared with about 6% in the original study.</li>
                 </ul>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="" data-color="none">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Solarskin: venture idea</h4>
+                <p class="pf-summary">Techno-economic analysis and modeling for a solar venture concept.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>[Course, term] · Team venture project · My contribution: techno-economic analysis (TEA) and modeling</em></p>
+                  <p>[Describe the venture idea and what the TEA showed.]</p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials carbon" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Environmental burden archetypes of US data centers</h4>
+                <p class="pf-summary">PCA and k-means on ~950 US data centers reveal four archetypes of water, carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
+                  <p>
+                  We applied PCA and k-means clustering to ~950 US data centers using WRI Aqueduct water risk,
+                  EPA eGRID grid emissions, and CDC Environmental Justice Index data, identifying four archetypes of
+                  combined water, carbon, and community burden.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Waste-reduction roadmap for Sappi North America</h4>
+                <p class="pf-summary">A cross-industry composting pathway to cut landfill dependence at Sappi’s mills.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
+                  <p>
+                  We analyzed mill waste streams and the operational, regulatory, and partnership constraints behind landfill
+                  dependence, and identified cross-industry composting as the most promising beneficial-use pathway, with a
+                  proposed regional partnership model (see Experience).
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="uncertainty" data-color="uncertainty">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Dependence-aware uncertainty and sensitivity analysis for LCA</h4>
+                <p class="pf-summary">Uncertainty and sensitivity analysis for LCA that respects correlations and mass balances.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Methods project · In development</em></p>
+                  <p>
+                  Most LCA uncertainty analyses still sample inputs independently, which can break mass balances and
+                  distort comparisons between products. I am developing a statistical framework for uncertainty
+                  propagation and global sensitivity analysis that respects how LCA inputs actually depend on each other:
+                  correlated and non-Gaussian inputs (e.g., copulas), compositional and mass-balance constraints
+                  (e.g., Dirichlet distributions), and joint sensitivity across multiple impact categories. The aim is
+                  a method that preserves physical structure, scales to full LCA models, and tells practitioners when
+                  a comparative conclusion is robust.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Cooling energy, cost, and PUE risk across US data centers</h4>
+                <p class="pf-summary">How climate drives cooling energy, PUE and operating cost risk across US climate zones.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Modeling project · In development</em></p>
+                  <p>
+                  How exposed are data center operating costs to climate? I am modeling how cooling energy responds to
+                  outdoor temperature across US climate zones, and how that propagates to power usage effectiveness (PUE)
+                  and cost. The core chain is simple: cooling energy as a function of temperature, and cost as energy
+                  multiplied by the local electricity price, but combining it with climate variability, warming scenarios,
+                  and regional price differences turns it into a risk model for siting and operating decisions.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Quantifying the coupled material and water trade-offs of the data center cooling transition</h4>
+                <p class="pf-summary">The water–material trade-off of moving from air to liquid cooling, across six architectures to 2040.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development</em></p>
+                  <p>
+                  Rising rack power densities are pushing data centers from air cooling toward rear-door heat exchangers,
+                  direct-to-chip liquid cooling, and immersion. Liquid cooling allows heat to be rejected at higher
+                  temperatures, which can make dry heat rejection feasible and cut on-site water use. But dry coolers need
+                  far more heat transfer surface, and therefore more copper, aluminum, and steel. I am building a parametric
+                  material intensity model across six cooling architectures and five heat rejection equipment classes,
+                  drawing on manufacturer submittal data, Open Compute Project specifications, environmental product
+                  declarations, and first-principles thermal sizing, with Monte Carlo uncertainty and global sensitivity
+                  analysis. Applied across US climate zones and water stress categories, the model maps the water–material
+                  trade-off frontier and projects material demand, in-use stock, and end-of-life availability to 2040.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials minerals" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Spatially explicit material stocks and end-of-life flows across US data centers</h4>
+                <p class="pf-summary">Facility-resolved dynamic MFA of US data centers, overlaid with water stress, grid carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development · Builds on the 1.C51 team project below</em></p>
+                  <p>
+                  National and global material flow analyses hide where data center materials actually accumulate. This
+                  project builds a facility-resolved dynamic MFA of the US data center fleet, estimating in-place stocks of
+                  copper, aluminum, steel, and selected critical minerals, and projecting end-of-life outflows with
+                  layer-specific lifetimes for IT equipment, mechanical and electrical systems, and building structure.
+                  Facility-level results are intersected with water stress (WRI Aqueduct 4.0), grid carbon intensity
+                  (EPA eGRID), and community environmental burden (CDC Environmental Justice Index) to ask where material is
+                  accumulating, whether recovery capacity exists where retirement waves will arrive, and where those waves
+                  coincide with regions already under environmental stress.
+                </p>
                 </details>
               </article>
               </div>
