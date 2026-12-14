@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
   </head>
   <body class="is-preload">
 
@@ -130,16 +131,60 @@
           </section>
 -->
           <!-- Current & Recent Projects -->
+		<!-- Research themes (click a tile to filter projects) -->
+		<section id="themes" class="wrapper style1 pf-themes">
+            <div class="inner">
+              <div class="pf-tiles">
+                <button type="button" class="pf-tile pf-bg-materials" data-theme="materials" aria-pressed="false">
+                  <span class="pf-tile-count" data-count-for="materials"></span>
+                  <span class="pf-tile-title">Material stocks &amp; flows of data centers</span>
+                  <span class="pf-tile-text">Dynamic MFA of the materials locked in IT hardware, power, cooling and buildings.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-minerals" data-theme="minerals" aria-pressed="false">
+                  <span class="pf-tile-count" data-count-for="minerals"></span>
+                  <span class="pf-tile-title">Critical minerals &amp; supply risk</span>
+                  <span class="pf-tile-text">How computing growth drives mineral demand, and how exposed chips are to supply shocks.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-carbon" data-theme="carbon" aria-pressed="false">
+                  <span class="pf-tile-count" data-count-for="carbon"></span>
+                  <span class="pf-tile-title">Carbon of computing</span>
+                  <span class="pf-tile-text">Embodied vs. operational carbon, and when upgrading hardware actually saves emissions.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-uncertainty" data-theme="uncertainty" aria-pressed="false">
+                  <span class="pf-tile-count" data-count-for="uncertainty"></span>
+                  <span class="pf-tile-title">Uncertainty-aware decisions</span>
+                  <span class="pf-tile-text">Making data gaps explicit and testing whether differences between options hold up.</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Projects -->
 		<section id="projects" class="wrapper style1">
             <div class="inner">
-              <header class="major">
-                <h3>Current projects</h3>
-              </header>
-
-              <div class="box">
+              <div class="pf-projects-head">
+                <header class="major"><h3>Projects</h3></header>
+                <div class="pf-filters" role="group" aria-label="Filter projects by status">
+                  <button type="button" class="pf-filter button small is-active" data-filter="all">All</button>
+                  <button type="button" class="pf-filter button small" data-filter="current">Current</button>
+                  <button type="button" class="pf-filter button small" data-filter="upcoming">Upcoming</button>
+                  <button type="button" class="pf-filter button small" data-filter="course">Course projects</button>
+                  <button type="button" class="pf-filter button small" data-filter="earlier">Earlier</button>
+                </div>
+              </div>
+              <p class="pf-intro">My long-term goal is a comprehensive assessment of the environmental and social impacts of data centers:
+                the materials they lock up, the carbon they emit, the water they consume, and the communities that host them.
+                These upcoming projects extend my current work toward that picture.</p>
+              <p class="pf-active-theme" hidden>Showing projects in <strong></strong> · <a href="#projects" class="pf-clear">show all</a></p>
+              <div class="pf-grid">
+              <article class="pf-card" data-status="current" data-themes="materials minerals" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Dynamic material flow analysis of data center hardware and infrastructure</h4>
-                <p><em>With S. Mahjoubi and E. Olivetti · Draft in progress · Presented at ISIE-SEM 2026</em></p>
-                <p>
+                <p class="pf-summary">Embedded material stocks across IT, power, cooling and building shell, with Weibull lifetimes and Monte Carlo uncertainty.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With S. Mahjoubi and E. Olivetti · Draft in progress · Presented at ISIE-SEM 2026</em></p>
+                  <p>
                   I quantify embedded material stocks and flows across data center subsystems: IT hardware,
                   power and cooling equipment, and the building shell, and model critical and bulk material
                   trajectories under capacity growth scenarios. Weibull-based lifetime distributions capture how
@@ -147,23 +192,31 @@
                   Monte Carlo simulation propagates uncertainty through material intensities and growth assumptions.
                   The model also explores recovery scenarios for critical minerals at end of life.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="minerals" data-color="minerals">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Critical material supply risk exposure across semiconductor technology nodes</h4>
-                <p><em>With A. Gupta, G. Peters, E. Olivetti, and G. Norris · Draft in progress</em></p>
-                <p>
+                <p class="pf-summary">How vulnerable semiconductor fabs are to critical mineral supply risk, across processes and technology nodes.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With A. Gupta, G. Peters, E. Olivetti, and G. Norris · Draft in progress</em></p>
+                  <p>
                   I assess how vulnerable semiconductor manufacturing is to critical mineral supply risk, and how
                   that vulnerability changes across fabrication processes and technology nodes. The work adapts an
                   exposure-based supply risk framework from automotive electrification research, combining
                   bottom-up material use in fabs with top-down indicators of supply concentration and import reliance.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Discernible carbon savings in server refresh decisions</h4>
-                <p><em>With N. Bashir and E. Olivetti · Draft in progress · Thesis chapter: “The Hidden Cost of Upgrades”</em></p>
-                <p>
+                <p class="pf-summary">LCA, measured power on 12 servers, and a fleet model: an intermediate server lifetime minimizes emissions.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With N. Bashir and E. Olivetti · Draft in progress · Thesis chapter: “The Hidden Cost of Upgrades”</em></p>
+                  <p>
                   When does replacing a server with a newer, more efficient one actually reduce emissions? This project
                   couples three pieces: a streamlined LCA model of server embodied carbon with Monte Carlo uncertainty,
                   empirical power measurements across 12 enterprise servers on the Chameleon Cloud testbed, and a system
@@ -171,42 +224,44 @@
                   between servers hold up under uncertainty, and find that an intermediate server lifetime (neither
                   aggressive refresh nor long retention) minimizes cumulative emissions.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Uncertainty-aware carbon footprint modeling for sustainable computing</h4>
-                <p><em>Led by N. Bashir, with the Olivetti and Delimitrou groups and industry collaborators · Draft in progress</em></p>
-                <p>
+                <p class="pf-summary">Carbon footprint models for servers that make data gaps explicit and show which assumptions matter most.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Led by N. Bashir, with the Olivetti and Delimitrou groups and industry collaborators · Draft in progress</em></p>
+                  <p>
                   This collaboration develops uncertainty-aware carbon footprint models for server hardware and
                   semiconductor-intensive systems. By quantifying data gaps and performing sensitivity analysis, we
                   identify which parameters and supply-chain assumptions matter most for sustainable computing decisions.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>PAIA – Product Attributes to Impact Algorithm</h4>
-                <p><em>With A. Gupta, R. Kirchain, G. Norris, and E. Olivetti · Industry-facing methodology</em></p>
-                <p>
+                <p class="pf-summary">Streamlined LCA linking ICT product attributes to Scope 1–3 impacts when full inventories are missing.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With A. Gupta, R. Kirchain, G. Norris, and E. Olivetti · Industry-facing methodology</em></p>
+                  <p>
                   I contribute to PAIA, a streamlined LCA methodology that links product-level attributes of ICT
                   equipment to environmental impacts across Scope&nbsp;1–3 emissions, helping manufacturers estimate
                   footprints when full inventory data are not available.
                 </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Upcoming projects</h3>
-              </header>
-
-              <p>
-                My long-term goal is a comprehensive assessment of the environmental and social impacts of data centers:
-                the materials they lock up, the carbon they emit, the water they consume, and the communities that host them.
-                These upcoming projects extend my current work toward that picture.
-              </p>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="uncertainty" data-color="uncertainty">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
                 <h4>Dependence-aware uncertainty and sensitivity analysis for LCA</h4>
-                <p><em>Methods project · In development</em></p>
-                <p>
+                <p class="pf-summary">Uncertainty and sensitivity analysis for LCA that respects correlations and mass balances.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Methods project · In development</em></p>
+                  <p>
                   Most LCA uncertainty analyses still sample inputs independently, which can break mass balances and
                   distort comparisons between products. I am developing a statistical framework for uncertainty
                   propagation and global sensitivity analysis that respects how LCA inputs actually depend on each other:
@@ -215,24 +270,32 @@
                   a method that preserves physical structure, scales to full LCA models, and tells practitioners when
                   a comparative conclusion is robust.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
                 <h4>Cooling energy, cost, and PUE risk across US data centers</h4>
-                <p><em>Modeling project · In development</em></p>
-                <p>
+                <p class="pf-summary">How climate drives cooling energy, PUE and operating cost risk across US climate zones.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Modeling project · In development</em></p>
+                  <p>
                   How exposed are data center operating costs to climate? I am modeling how cooling energy responds to
                   outdoor temperature across US climate zones, and how that propagates to power usage effectiveness (PUE)
                   and cost. The core chain is simple: cooling energy as a function of temperature, and cost as energy
                   multiplied by the local electricity price, but combining it with climate variability, warming scenarios,
                   and regional price differences turns it into a risk model for siting and operating decisions.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
                 <h4>Quantifying the coupled material and water trade-offs of the data center cooling transition</h4>
-                <p><em>In development</em></p>
-                <p>
+                <p class="pf-summary">The water–material trade-off of moving from air to liquid cooling, across six architectures to 2040.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development</em></p>
+                  <p>
                   Rising rack power densities are pushing data centers from air cooling toward rear-door heat exchangers,
                   direct-to-chip liquid cooling, and immersion. Liquid cooling allows heat to be rejected at higher
                   temperatures, which can make dry heat rejection feasible and cut on-site water use. But dry coolers need
@@ -243,12 +306,16 @@
                   analysis. Applied across US climate zones and water stress categories, the model maps the water–material
                   trade-off frontier and projects material demand, in-use stock, and end-of-life availability to 2040.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials minerals" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
                 <h4>Spatially explicit material stocks and end-of-life flows across US data centers</h4>
-                <p><em>In development · Builds on the 1.C51 team project below</em></p>
-                <p>
+                <p class="pf-summary">Facility-resolved dynamic MFA of US data centers, overlaid with water stress, grid carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development · Builds on the 1.C51 team project below</em></p>
+                  <p>
                   National and global material flow analyses hide where data center materials actually accumulate. This
                   project builds a facility-resolved dynamic MFA of the US data center fleet, estimating in-place stocks of
                   copper, aluminum, steel, and selected critical minerals, and projecting end-of-life outflows with
@@ -258,51 +325,59 @@
                   accumulating, whether recovery capacity exists where retirement waves will arrive, and where those waves
                   coincide with regions already under environmental stress.
                 </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Course projects</h3>
-              </header>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials carbon" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
                 <h4>Environmental burden archetypes of US data centers</h4>
-                <p><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
-                <p>
+                <p class="pf-summary">PCA and k-means on ~950 US data centers reveal four archetypes of water, carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
+                  <p>
                   We applied PCA and k-means clustering to ~950 US data centers using WRI Aqueduct water risk,
                   EPA eGRID grid emissions, and CDC Environmental Justice Index data, identifying four archetypes of
                   combined water, carbon, and community burden.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
                 <h4>Waste-reduction roadmap for Sappi North America</h4>
-                <p><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
-                <p>
+                <p class="pf-summary">A cross-industry composting pathway to cut landfill dependence at Sappi’s mills.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
+                  <p>
                   We analyzed mill waste streams and the operational, regulatory, and partnership constraints behind landfill
                   dependence, and identified cross-industry composting as the most promising beneficial-use pathway, with a
                   proposed regional partnership model (see Experience).
                 </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Earlier projects</h3>
-              </header>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="earlier" data-themes="carbon" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-earlier">Earlier</span></div>
                 <h4>Carbon footprinting of semiconductor manufacturing (2023–2025)</h4>
-                <p><em>Olivetti Group, MIT · With N. Bashir, J. Xia, A. Gupta, M. Zgola, G. Norris, and E. Olivetti</em></p>
-                <p>
+                <p class="pf-summary">Scope 1/2/3 emissions of semiconductor fabrication, from bottom-up process models and industry data.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Olivetti Group, MIT · With N. Bashir, J. Xia, A. Gupta, M. Zgola, G. Norris, and E. Olivetti</em></p>
+                  <p>
                   In the first phase of my PhD, I analyzed semiconductor fabrication and IC manufacturing to quantify
                   Scope&nbsp;1/2/3 emissions, combining bottom-up process models with top-down industry data. This
                   included an on-site fab assessment at Seagate Technology (see Experience) and led to a poster at
                   MIT Sustainability Connect 2025 and invited talks at MITEC and Seagate.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="earlier" data-themes="" data-color="none">
+                <div class="pf-tags"><span class="pf-status pf-status-earlier">Earlier</span></div>
                 <h4>Undergraduate research, IIT Madras (2020–2022)</h4>
-
-                <h5>Thin film heaters</h5>
+                <p class="pf-summary">Thin film heaters, Drude model simulation, Marangoni flows and ML for polymer properties.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  
+                  <h5>Thin film heaters</h5>
                 <p><em>Electronic Materials and Thin Films Lab · May 2020 – Apr 2021 · With T. Bhargavi, N. M. Nair, and P. Swaminathan</em></p>
                 <ul>
                   <li>Developed a silver nanowire-based thin film heater with potential for flexible, wearable, and anti-fogging applications.</li>
@@ -332,17 +407,19 @@
                   <li>Converted SMILES strings into binary images and modeled them with a combination of convolutional neural networks.</li>
                   <li>Reduced relative error to about 4%, compared with about 6% in the original study.</li>
                 </ul>
+                </details>
+              </article>
               </div>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Publications & Presentations -->
-          <section id="publications" class="wrapper style1">
+          <section id="publications" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Publications &amp; Presentations</h3>
-              </header>
+              <details class="pf-collapse" open>
+                <summary><h3>Publications &amp; Presentations</h3></summary>
+                <div class="pf-collapse-body">
 			  <h4>Working Drafts</h4>
 				<ul>
                 <li>
@@ -435,16 +512,18 @@
 					MITEC Student Speaker Series, Massachusetts Institute of Technology, October 27 2023.
                 </li>
               </ul>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
 		 <!-- Professional Experience -->
-          <section id="experience" class="wrapper style1">
+          <section id="experience" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Professional Experience</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Professional Experience</h3></summary>
+                <div class="pf-collapse-body">
 
 			<h4>Sappi North America</h4>
 				Sustainable Business Lab Project, Feb 2025 - May 2025 <br>
@@ -497,6 +576,8 @@
                   Developed a web-based tool to learn and practice a Sanskrit grammatical aspect using HTML and JavaScript.
                 </li>
               </ul>
+              </div>
+              </details>
 			</div>
 			  <hr class="major" />
 			  
@@ -504,12 +585,12 @@
 
 				
           <!-- Teaching -->
-          <section id="teaching" class="wrapper style1">
+          <section id="teaching" class="wrapper style1 pf-section">
 			  
             <div class="inner">
-              <header class="major">
-                <h3>Teaching</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Teaching</h3></summary>
+                <div class="pf-collapse-body">
 
 				<p>
 				  Teaching has been part of my life since 2015, when I began volunteering as a Sanskrit teacher.
@@ -583,6 +664,8 @@
 				</ul>
 
 
+              </div>
+              </details>
 			</div>
 			  <hr class="major" />
 			  
@@ -605,15 +688,14 @@
                 </p>
               </div>
 			  -->
-            </div>
           </section>
 
           <!-- Methods & Skills -->
-          <section id="skills" class="wrapper style1">
+          <section id="skills" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Methods &amp; Skills</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Methods &amp; Skills</h3></summary>
+                <div class="pf-collapse-body">
 
               <div class="features">
                 <section>
@@ -786,16 +868,18 @@
                   </ul>
                 </section>
               </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Awards & Certifications -->
-          <section id="recognition" class="wrapper style1">
+          <section id="recognition" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Awards &amp; Certifications</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Awards &amp; Certifications</h3></summary>
+                <div class="pf-collapse-body">
               <div class="features">
                 <section>
                   <h4>Fellowships &amp; Awards</h4>
@@ -818,16 +902,18 @@
                   </ul>
                 </section>
               </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Leadership & Service -->
-          <section id="leadership" class="wrapper style1">
+          <section id="leadership" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Leadership &amp; Service</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Leadership &amp; Service</h3></summary>
+                <div class="pf-collapse-body">
 
               <h4>Path of Professorship, MIT</h4>
               Student Volunteer, Nov 2025
@@ -861,16 +947,18 @@
               <ul>
                 <li>Proposed an outreach plan for educational startups; finalist among 200+ teams in the business case study event.</li>
               </ul>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
 	  <!-- Courses -->
-          <section id="courses" class="wrapper style1">
+          <section id="courses" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Courses</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Courses</h3></summary>
+                <div class="pf-collapse-body">
               <div class="features">
                 <section>
 					<h4>Sustainability, Industrial Ecology &amp; Environmental Systems</h4>
@@ -935,6 +1023,8 @@
                 </section>
                 
               </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
@@ -967,6 +1057,7 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/portfolio.js"></script>
 
   </body>
 </html>
