@@ -8,12 +8,6 @@
 	var note = document.querySelector('.pf-active-theme');
 	var state = { status: 'all', theme: null };
 
-	tiles.forEach(function (t) {
-		var k = t.getAttribute('data-theme');
-		var n = cards.filter(function (c) { return (' ' + c.getAttribute('data-themes') + ' ').indexOf(' ' + k + ' ') > -1; }).length;
-		var el = t.querySelector('[data-count-for]');
-		if (el) el.textContent = n + (n === 1 ? ' project' : ' projects');
-	});
 
 	function apply() {
 		cards.forEach(function (c) {
