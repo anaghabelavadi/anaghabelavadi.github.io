@@ -149,3 +149,55 @@ details.pf-collapse > summary:focus-visible { outline: 2px solid #000; outline-o
 	.pf-tiles, .pf-grid { grid-template-columns: minmax(0, 1fr); }
 	button.pf-tile { min-height: 0; }
 }
+
+/* Methods & Skills tiles */
+.pf-skills {
+	display: grid;
+	grid-template-columns: repeat(5, minmax(0, 1fr));
+	gap: 1rem;
+}
+button.pf-skill {
+	all: unset;
+	box-sizing: border-box;
+	cursor: pointer;
+	display: flex;
+	flex-direction: column;
+	border: 1px solid var(--pf-line);
+	border-radius: 8px;
+	overflow: hidden;
+	background: #fff;
+	color: #333 !important;
+	white-space: normal;
+	text-align: left;
+	letter-spacing: normal;
+	text-transform: none;
+	transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+button.pf-skill:hover, button.pf-skill:active, button.pf-skill:focus-visible { color: #333 !important; transform: translateY(-3px); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1); }
+button.pf-skill:focus-visible { outline: 3px solid #000; outline-offset: 2px; }
+button.pf-skill[aria-expanded="true"] { border-color: #000; box-shadow: 0 0 0 1px #000; }
+.pf-skill-art { background: #f6f7f8; padding: 0.75rem 0.5rem; display: flex; justify-content: center; }
+.pf-skill-art svg { width: 100%; max-width: 180px; height: auto; }
+.pf-skill-body { padding: 0.8rem 1rem 1rem; display: flex; flex-direction: column; gap: 0.25rem; }
+.pf-skill-title { font-weight: 700; color: #000; font-size: 0.95rem; line-height: 1.3; }
+.pf-skill-desc { font-size: 0.8rem; color: #555; line-height: 1.45; }
+.pf-skill-panel {
+	grid-column: 1 / -1;
+	border: 1px solid #000;
+	border-radius: 8px;
+	padding: 1.25rem 1.5rem 0.5rem;
+	background: #fafafa;
+}
+.pf-skill-panel h4 { margin-bottom: 0.75rem; }
+.pf-skill-panel li { font-size: 0.92rem; margin-bottom: 0.5rem; }
+.pf-languages { display: flex; align-items: center; gap: 1.25rem; flex-wrap: wrap; border-top: 1px solid var(--pf-line); margin-top: 1.5rem; padding-top: 1.25rem; }
+.pf-languages svg { width: 160px; height: auto; }
+.pf-languages p { margin: 0; flex: 1 1 320px; }
+.pf-languages svg { flex: 0 0 auto; }
+
+@media screen and (max-width: 1280px) {
+	.pf-skills { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+@media screen and (max-width: 736px) {
+	.pf-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
