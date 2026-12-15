@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <link rel="stylesheet" href="assets/css/main.css" />
     <noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
   </head>
   <body class="is-preload">
 
@@ -130,16 +131,72 @@
           </section>
 -->
           <!-- Current & Recent Projects -->
+		<!-- Research themes (click a tile to filter projects) -->
+		<section id="themes" class="wrapper style1 pf-themes">
+            <div class="inner">
+              <div class="pf-tiles">
+                <button type="button" class="pf-tile pf-bg-materials" data-theme="materials" aria-pressed="false">
+                  <span class="pf-tile-count">View projects</span>
+                  <span class="pf-tile-title">Material stocks &amp; flows of data centers</span>
+                  <span class="pf-tile-text">Dynamic MFA of the materials locked in IT hardware, power, cooling and buildings.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-minerals" data-theme="minerals" aria-pressed="false">
+                  <span class="pf-tile-count">View projects</span>
+                  <span class="pf-tile-title">Critical minerals &amp; supply risk</span>
+                  <span class="pf-tile-text">How computing growth drives mineral demand, and how exposed chips are to supply shocks.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-carbon" data-theme="carbon" aria-pressed="false">
+                  <span class="pf-tile-count">View projects</span>
+                  <span class="pf-tile-title">Carbon of computing</span>
+                  <span class="pf-tile-text">Embodied vs. operational carbon, and when upgrading hardware actually saves emissions.</span>
+                </button>
+                <button type="button" class="pf-tile pf-bg-uncertainty" data-theme="uncertainty" aria-pressed="false">
+                  <span class="pf-tile-count">View projects</span>
+                  <span class="pf-tile-title">Uncertainty-aware decisions</span>
+                  <span class="pf-tile-text">Making data gaps explicit and testing whether differences between options hold up.</span>
+                </button>
+              </div>
+            </div>
+          </section>
+
+          <!-- Projects -->
 		<section id="projects" class="wrapper style1">
             <div class="inner">
-              <header class="major">
-                <h3>Current projects</h3>
-              </header>
-
-              <div class="box">
+              <div class="pf-projects-head">
+                <header class="major"><h3>Projects</h3></header>
+                <div class="pf-filters" role="group" aria-label="Filter projects by status">
+                  <button type="button" class="pf-filter button small is-active" data-filter="all">All</button>
+                  <button type="button" class="pf-filter button small" data-filter="current">Current</button>
+                  <button type="button" class="pf-filter button small" data-filter="earlier">Earlier</button>
+                  <button type="button" class="pf-filter button small" data-filter="course">Course projects</button>
+                  <button type="button" class="pf-filter button small" data-filter="upcoming">Upcoming</button>
+                </div>
+              </div>
+              <p class="pf-intro">My long-term goal is a comprehensive assessment of the environmental and social impacts of data centers:
+                the materials they lock up, the carbon they emit, the water they consume, and the communities that host them.
+                These upcoming projects extend my current work toward that picture.</p>
+              <p class="pf-active-theme" hidden>Showing projects in <strong></strong> · <a href="#projects" class="pf-clear">show all</a></p>
+              <div class="pf-grid">
+              <!--
+                HOW TO ADD A PROJECT: copy one <article class="pf-card"> block.
+                data-status: current | upcoming | course | earlier
+                data-themes: any of materials minerals carbon uncertainty (space separated; empty if none)
+                data-color:  the main theme (sets the top border colour), or none
+                Links row: <a class="pf-link" href="URL"><span class="pf-link-kind">Paper</span> Venue Year</a>
+                (kinds: Paper, Draft, Talk, Poster, Blog). Use <span class="pf-link"> when there is no URL yet.
+              -->
+              <article class="pf-card" data-status="current" data-themes="materials minerals" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Dynamic material flow analysis of data center hardware and infrastructure</h4>
-                <p><em>With S. Mahjoubi and E. Olivetti · Draft in progress · Presented at ISIE-SEM 2026</em></p>
-                <p>
+                <p class="pf-summary">Embedded material stocks across IT, power, cooling and building shell, with Weibull lifetimes and Monte Carlo uncertainty.</p>
+                <div class="pf-links">
+                  <a class="pf-link" href="https://www.nature.com/articles/s44359-026-00242-6"><span class="pf-link-kind">Paper</span> Nat. Rev. Clean Technol. 2026</a>
+                  <span class="pf-link"><span class="pf-link-kind">Talk</span> ISIE-SEM 2026</span>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With E. Olivetti · Draft in progress · Presented at ISIE-SEM 2026</em></p>
+                  <p>
                   I quantify embedded material stocks and flows across data center subsystems: IT hardware,
                   power and cooling equipment, and the building shell, and model critical and bulk material
                   trajectories under capacity growth scenarios. Weibull-based lifetime distributions capture how
@@ -147,23 +204,34 @@
                   Monte Carlo simulation propagates uncertainty through material intensities and growth assumptions.
                   The model also explores recovery scenarios for critical minerals at end of life.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="minerals" data-color="minerals">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Critical material supply risk exposure across semiconductor technology nodes</h4>
-                <p><em>With A. Gupta, G. Peters, E. Olivetti, and G. Norris · Draft in progress</em></p>
-                <p>
+                <p class="pf-summary">How vulnerable semiconductor fabs are to critical mineral supply risk, across processes and technology nodes.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With A. Gupta, G. Peters, E. Olivetti, and G. Norris · Draft in progress</em></p>
+                  <p>
                   I assess how vulnerable semiconductor manufacturing is to critical mineral supply risk, and how
                   that vulnerability changes across fabrication processes and technology nodes. The work adapts an
                   exposure-based supply risk framework from automotive electrification research, combining
                   bottom-up material use in fabs with top-down indicators of supply concentration and import reliance.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Discernible carbon savings in server refresh decisions</h4>
-                <p><em>With N. Bashir and E. Olivetti · Draft in progress · Thesis chapter: “The Hidden Cost of Upgrades”</em></p>
-                <p>
+                <p class="pf-summary">LCA, measured power on 12 servers, and a fleet model: an intermediate server lifetime minimizes emissions.</p>
+                <div class="pf-links">
+                  <span class="pf-link"><span class="pf-link-kind">Poster</span> MITEI Annual Research Conference 2024</span>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With N. Bashir and E. Olivetti · Draft in progress · Thesis chapter: “The Hidden Cost of Upgrades”</em></p>
+                  <p>
                   When does replacing a server with a newer, more efficient one actually reduce emissions? This project
                   couples three pieces: a streamlined LCA model of server embodied carbon with Monte Carlo uncertainty,
                   empirical power measurements across 12 enterprise servers on the Chameleon Cloud testbed, and a system
@@ -171,138 +239,86 @@
                   between servers hold up under uncertainty, and find that an intermediate server lifetime (neither
                   aggressive refresh nor long retention) minimizes cumulative emissions.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>Uncertainty-aware carbon footprint modeling for sustainable computing</h4>
-                <p><em>Led by N. Bashir, with the Olivetti and Delimitrou groups and industry collaborators · Draft in progress</em></p>
-                <p>
+                <p class="pf-summary">Carbon footprint models for servers that make data gaps explicit and show which assumptions matter most.</p>
+                <div class="pf-links">
+                  <a class="pf-link" href="https://dl.acm.org/doi/10.1145/3698038.3698542"><span class="pf-link-kind">Paper</span> ACM SoCC 2024</a>
+                  <span class="pf-link"><span class="pf-link-kind">Poster</span> IEEE ISIE 2025</span>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Led by N. Bashir, with the Olivetti and Delimitrou groups and industry collaborators · Draft in progress</em></p>
+                  <p>
                   This collaboration develops uncertainty-aware carbon footprint models for server hardware and
                   semiconductor-intensive systems. By quantifying data gaps and performing sensitivity analysis, we
                   identify which parameters and supply-chain assumptions matter most for sustainable computing decisions.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="" data-color="none">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
+                <h4>Data center digital library</h4>
+                <p class="pf-summary">[One-line summary of the data center digital library.]</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With Michelle Westerlaken and Wacuka Ngata</em></p>
+                  <p>[Describe the project and your role here.]</p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="current" data-themes="carbon" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-current">Current</span></div>
                 <h4>PAIA – Product Attributes to Impact Algorithm</h4>
-                <p><em>With A. Gupta, R. Kirchain, G. Norris, and E. Olivetti · Industry-facing methodology</em></p>
-                <p>
+                <p class="pf-summary">Streamlined LCA linking ICT product attributes to Scope 1–3 impacts when full inventories are missing.</p>
+                <div class="pf-links">
+                  <span class="pf-link"><span class="pf-link-kind">Talk</span> Electronics Goes Green 2024</span>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>With A. Gupta, R. Kirchain, G. Norris, and E. Olivetti · Industry-facing methodology</em></p>
+                  <p>
                   I contribute to PAIA, a streamlined LCA methodology that links product-level attributes of ICT
                   equipment to environmental impacts across Scope&nbsp;1–3 emissions, helping manufacturers estimate
                   footprints when full inventory data are not available.
                 </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Upcoming projects</h3>
-              </header>
-
-              <p>
-                My long-term goal is a comprehensive assessment of the environmental and social impacts of data centers:
-                the materials they lock up, the carbon they emit, the water they consume, and the communities that host them.
-                These upcoming projects extend my current work toward that picture.
-              </p>
-
-              <div class="box">
-                <h4>Dependence-aware uncertainty and sensitivity analysis for LCA</h4>
-                <p><em>Methods project · In development</em></p>
-                <p>
-                  Most LCA uncertainty analyses still sample inputs independently, which can break mass balances and
-                  distort comparisons between products. I am developing a statistical framework for uncertainty
-                  propagation and global sensitivity analysis that respects how LCA inputs actually depend on each other:
-                  correlated and non-Gaussian inputs (e.g., copulas), compositional and mass-balance constraints
-                  (e.g., Dirichlet distributions), and joint sensitivity across multiple impact categories. The aim is
-                  a method that preserves physical structure, scales to full LCA models, and tells practitioners when
-                  a comparative conclusion is robust.
-                </p>
-              </div>
-
-              <div class="box">
-                <h4>Cooling energy, cost, and PUE risk across US data centers</h4>
-                <p><em>Modeling project · In development</em></p>
-                <p>
-                  How exposed are data center operating costs to climate? I am modeling how cooling energy responds to
-                  outdoor temperature across US climate zones, and how that propagates to power usage effectiveness (PUE)
-                  and cost. The core chain is simple: cooling energy as a function of temperature, and cost as energy
-                  multiplied by the local electricity price, but combining it with climate variability, warming scenarios,
-                  and regional price differences turns it into a risk model for siting and operating decisions.
-                </p>
-              </div>
-
-              <div class="box">
-                <h4>Quantifying the coupled material and water trade-offs of the data center cooling transition</h4>
-                <p><em>In development</em></p>
-                <p>
-                  Rising rack power densities are pushing data centers from air cooling toward rear-door heat exchangers,
-                  direct-to-chip liquid cooling, and immersion. Liquid cooling allows heat to be rejected at higher
-                  temperatures, which can make dry heat rejection feasible and cut on-site water use. But dry coolers need
-                  far more heat transfer surface, and therefore more copper, aluminum, and steel. I am building a parametric
-                  material intensity model across six cooling architectures and five heat rejection equipment classes,
-                  drawing on manufacturer submittal data, Open Compute Project specifications, environmental product
-                  declarations, and first-principles thermal sizing, with Monte Carlo uncertainty and global sensitivity
-                  analysis. Applied across US climate zones and water stress categories, the model maps the water–material
-                  trade-off frontier and projects material demand, in-use stock, and end-of-life availability to 2040.
-                </p>
-              </div>
-
-              <div class="box">
-                <h4>Spatially explicit material stocks and end-of-life flows across US data centers</h4>
-                <p><em>In development · Builds on the 1.C51 team project below</em></p>
-                <p>
-                  National and global material flow analyses hide where data center materials actually accumulate. This
-                  project builds a facility-resolved dynamic MFA of the US data center fleet, estimating in-place stocks of
-                  copper, aluminum, steel, and selected critical minerals, and projecting end-of-life outflows with
-                  layer-specific lifetimes for IT equipment, mechanical and electrical systems, and building structure.
-                  Facility-level results are intersected with water stress (WRI Aqueduct 4.0), grid carbon intensity
-                  (EPA eGRID), and community environmental burden (CDC Environmental Justice Index) to ask where material is
-                  accumulating, whether recovery capacity exists where retirement waves will arrive, and where those waves
-                  coincide with regions already under environmental stress.
-                </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Course projects</h3>
-              </header>
-
-              <div class="box">
-                <h4>Environmental burden archetypes of US data centers</h4>
-                <p><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
-                <p>
-                  We applied PCA and k-means clustering to ~950 US data centers using WRI Aqueduct water risk,
-                  EPA eGRID grid emissions, and CDC Environmental Justice Index data, identifying four archetypes of
-                  combined water, carbon, and community burden.
-                </p>
-              </div>
-
-              <div class="box">
-                <h4>Waste-reduction roadmap for Sappi North America</h4>
-                <p><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
-                <p>
-                  We analyzed mill waste streams and the operational, regulatory, and partnership constraints behind landfill
-                  dependence, and identified cross-industry composting as the most promising beneficial-use pathway, with a
-                  proposed regional partnership model (see Experience).
-                </p>
-              </div>
-
-              <header class="major" style="margin-top: 3rem;">
-                <h3>Earlier projects</h3>
-              </header>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="earlier" data-themes="carbon" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-earlier">Earlier</span></div>
                 <h4>Carbon footprinting of semiconductor manufacturing (2023–2025)</h4>
-                <p><em>Olivetti Group, MIT · With N. Bashir, J. Xia, A. Gupta, M. Zgola, G. Norris, and E. Olivetti</em></p>
-                <p>
+                <p class="pf-summary">Scope 1/2/3 emissions of semiconductor fabrication, from bottom-up process models and industry data.</p>
+                <div class="pf-links">
+                  <span class="pf-link"><span class="pf-link-kind">Poster</span> MIT Sustainability Connect 2025</span>
+                  <span class="pf-link"><span class="pf-link-kind">Talk</span> MITEC Seminar 2025</span>
+                  <span class="pf-link"><span class="pf-link-kind">Talk</span> Seagate 2024</span>
+                  <a class="pf-link" href="blog-environmental-assessment.html"><span class="pf-link-kind">Blog</span> Paper vs. plastic bags</a>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Olivetti Group, MIT · With N. Bashir, J. Xia, A. Gupta, M. Zgola, G. Norris, and E. Olivetti</em></p>
+                  <p>
                   In the first phase of my PhD, I analyzed semiconductor fabrication and IC manufacturing to quantify
                   Scope&nbsp;1/2/3 emissions, combining bottom-up process models with top-down industry data. This
                   included an on-site fab assessment at Seagate Technology (see Experience) and led to a poster at
                   MIT Sustainability Connect 2025 and invited talks at MITEC and Seagate.
                 </p>
-              </div>
-
-              <div class="box">
+                </details>
+              </article>
+              <article class="pf-card" data-status="earlier" data-themes="" data-color="none">
+                <div class="pf-tags"><span class="pf-status pf-status-earlier">Earlier</span></div>
                 <h4>Undergraduate research, IIT Madras (2020–2022)</h4>
-
-                <h5>Thin film heaters</h5>
+                <p class="pf-summary">Thin film heaters, Drude model simulation, Marangoni flows and ML for polymer properties.</p>
+                <div class="pf-links">
+                  <a class="pf-link" href="https://ieeexplore.ieee.org/document/9963728"><span class="pf-link-kind">Paper</span> IEEE J-FLEX 2023</a>
+                  <span class="pf-link"><span class="pf-link-kind">Poster</span> IEEE-ICEE 2020</span>
+                </div>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  
+                  <h5>Thin film heaters</h5>
                 <p><em>Electronic Materials and Thin Films Lab · May 2020 – Apr 2021 · With T. Bhargavi, N. M. Nair, and P. Swaminathan</em></p>
                 <ul>
                   <li>Developed a silver nanowire-based thin film heater with potential for flexible, wearable, and anti-fogging applications.</li>
@@ -332,21 +348,134 @@
                   <li>Converted SMILES strings into binary images and modeled them with a combination of convolutional neural networks.</li>
                   <li>Reduced relative error to about 4%, compared with about 6% in the original study.</li>
                 </ul>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="" data-color="none">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Solarskin: venture idea</h4>
+                <p class="pf-summary">Techno-economic analysis and modeling for a solar venture concept.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>[Course, term] · Team venture project · My contribution: techno-economic analysis (TEA) and modeling</em></p>
+                  <p>[Describe the venture idea and what the TEA showed.]</p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials carbon" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Environmental burden archetypes of US data centers</h4>
+                <p class="pf-summary">PCA and k-means on ~950 US data centers reveal four archetypes of water, carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>1.C51 Machine Learning for Sustainable Systems, Spring 2026 · Team project with A. Chou and E. Davis · Advised by Prof. S. Amin and Dr. C. Cong</em></p>
+                  <p>
+                  We applied PCA and k-means clustering to ~950 US data centers using WRI Aqueduct water risk,
+                  EPA eGRID grid emissions, and CDC Environmental Justice Index data, identifying four archetypes of
+                  combined water, carbon, and community burden.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="course" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-course">Course project</span></div>
+                <h4>Waste-reduction roadmap for Sappi North America</h4>
+                <p class="pf-summary">A cross-industry composting pathway to cut landfill dependence at Sappi’s mills.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>15.878 Sustainable Business Lab, Spring 2025 · Team action-learning project with an industry host</em></p>
+                  <p>
+                  We analyzed mill waste streams and the operational, regulatory, and partnership constraints behind landfill
+                  dependence, and identified cross-industry composting as the most promising beneficial-use pathway, with a
+                  proposed regional partnership model (see Experience).
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="uncertainty" data-color="uncertainty">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Dependence-aware uncertainty and sensitivity analysis for LCA</h4>
+                <p class="pf-summary">Uncertainty and sensitivity analysis for LCA that respects correlations and mass balances.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Methods project · In development</em></p>
+                  <p>
+                  Most LCA uncertainty analyses still sample inputs independently, which can break mass balances and
+                  distort comparisons between products. I am developing a statistical framework for uncertainty
+                  propagation and global sensitivity analysis that respects how LCA inputs actually depend on each other:
+                  correlated and non-Gaussian inputs (e.g., copulas), compositional and mass-balance constraints
+                  (e.g., Dirichlet distributions), and joint sensitivity across multiple impact categories. The aim is
+                  a method that preserves physical structure, scales to full LCA models, and tells practitioners when
+                  a comparative conclusion is robust.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="carbon uncertainty" data-color="carbon">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Cooling energy, cost, and PUE risk across US data centers</h4>
+                <p class="pf-summary">How climate drives cooling energy, PUE and operating cost risk across US climate zones.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>Modeling project · In development</em></p>
+                  <p>
+                  How exposed are data center operating costs to climate? I am modeling how cooling energy responds to
+                  outdoor temperature across US climate zones, and how that propagates to power usage effectiveness (PUE)
+                  and cost. The core chain is simple: cooling energy as a function of temperature, and cost as energy
+                  multiplied by the local electricity price, but combining it with climate variability, warming scenarios,
+                  and regional price differences turns it into a risk model for siting and operating decisions.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Quantifying the coupled material and water trade-offs of the data center cooling transition</h4>
+                <p class="pf-summary">The water–material trade-off of moving from air to liquid cooling, across six architectures to 2040.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development</em></p>
+                  <p>
+                  Rising rack power densities are pushing data centers from air cooling toward rear-door heat exchangers,
+                  direct-to-chip liquid cooling, and immersion. Liquid cooling allows heat to be rejected at higher
+                  temperatures, which can make dry heat rejection feasible and cut on-site water use. But dry coolers need
+                  far more heat transfer surface, and therefore more copper, aluminum, and steel. I am building a parametric
+                  material intensity model across six cooling architectures and five heat rejection equipment classes,
+                  drawing on manufacturer submittal data, Open Compute Project specifications, environmental product
+                  declarations, and first-principles thermal sizing, with Monte Carlo uncertainty and global sensitivity
+                  analysis. Applied across US climate zones and water stress categories, the model maps the water–material
+                  trade-off frontier and projects material demand, in-use stock, and end-of-life availability to 2040.
+                </p>
+                </details>
+              </article>
+              <article class="pf-card" data-status="upcoming" data-themes="materials minerals" data-color="materials">
+                <div class="pf-tags"><span class="pf-status pf-status-upcoming">Upcoming</span></div>
+                <h4>Spatially explicit material stocks and end-of-life flows across US data centers</h4>
+                <p class="pf-summary">Facility-resolved dynamic MFA of US data centers, overlaid with water stress, grid carbon and community burden.</p>
+                <details class="pf-more">
+                  <summary>Read more</summary>
+                  <p class="pf-meta"><em>In development · Builds on the 1.C51 team project below</em></p>
+                  <p>
+                  National and global material flow analyses hide where data center materials actually accumulate. This
+                  project builds a facility-resolved dynamic MFA of the US data center fleet, estimating in-place stocks of
+                  copper, aluminum, steel, and selected critical minerals, and projecting end-of-life outflows with
+                  layer-specific lifetimes for IT equipment, mechanical and electrical systems, and building structure.
+                  Facility-level results are intersected with water stress (WRI Aqueduct 4.0), grid carbon intensity
+                  (EPA eGRID), and community environmental burden (CDC Environmental Justice Index) to ask where material is
+                  accumulating, whether recovery capacity exists where retirement waves will arrive, and where those waves
+                  coincide with regions already under environmental stress.
+                </p>
+                </details>
+              </article>
               </div>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Publications & Presentations -->
-          <section id="publications" class="wrapper style1">
+          <section id="publications" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Publications &amp; Presentations</h3>
-              </header>
+              <details class="pf-collapse" open>
+                <summary><h3>Publications &amp; Presentations</h3></summary>
+                <div class="pf-collapse-body">
 			  <h4>Working Drafts</h4>
 				<ul>
                 <li>
-                  <u>A. Belavadi Subramanya</u>, S. Mahjoubi, E. Olivetti,
+                  <u>A. Belavadi Subramanya</u>, E. Olivetti,
                   “Dynamic Material Flow Analysis of Data Center Hardware and Infrastructure.”
                 </li>
                 <li>
@@ -367,6 +496,11 @@
 				
               <h4>Publications</h4>
               <ul>
+                <li>
+                  E. A. Olivetti and <u>A. Belavadi Subramanya</u>,
+					“Data Centre Materials Need an End-of-Life Strategy as Deployment Accelerates,”
+					Nature Reviews Clean Technology, November 2026. DOI: <a href="https://www.nature.com/articles/s44359-026-00242-6">10.1038/s44359-026-00242-6</a>.
+                </li>
                 <li>
                   N. Bashir, V. Gohil, <u>A. Belavadi Subramanya</u>, M. Shahrad, D. Irwin, E. Olivetti, and C. Delimitrou, 
 					“The Sunk Carbon Fallacy: Rethinking Carbon Footprint Metrics for Effective Carbon-Aware Scheduling,” 
@@ -435,16 +569,18 @@
 					MITEC Student Speaker Series, Massachusetts Institute of Technology, October 27 2023.
                 </li>
               </ul>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
 		 <!-- Professional Experience -->
-          <section id="experience" class="wrapper style1">
+          <section id="experience" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Professional Experience</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Professional Experience</h3></summary>
+                <div class="pf-collapse-body">
 
 			<h4>Sappi North America</h4>
 				Sustainable Business Lab Project, Feb 2025 - May 2025 <br>
@@ -497,6 +633,8 @@
                   Developed a web-based tool to learn and practice a Sanskrit grammatical aspect using HTML and JavaScript.
                 </li>
               </ul>
+              </div>
+              </details>
 			</div>
 			  <hr class="major" />
 			  
@@ -504,12 +642,12 @@
 
 				
           <!-- Teaching -->
-          <section id="teaching" class="wrapper style1">
+          <section id="teaching" class="wrapper style1 pf-section">
 			  
             <div class="inner">
-              <header class="major">
-                <h3>Teaching</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Teaching</h3></summary>
+                <div class="pf-collapse-body">
 
 				<p>
 				  Teaching has been part of my life since 2015, when I began volunteering as a Sanskrit teacher.
@@ -583,6 +721,8 @@
 				</ul>
 
 
+              </div>
+              </details>
 			</div>
 			  <hr class="major" />
 			  
@@ -605,145 +745,103 @@
                 </p>
               </div>
 			  -->
-            </div>
           </section>
 
           <!-- Methods & Skills -->
-          <section id="skills" class="wrapper style1">
+                    <section id="skills" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Methods &amp; Skills</h3>
-              </header>
-
-              <div class="features">
-                <section>
+              <details class="pf-collapse" open>
+                <summary><h3>Methods &amp; Skills</h3></summary>
+                <div class="pf-collapse-body">
+              <p class="pf-intro">Click a tile to see the full list for that area.</p>
+              <div class="pf-skills">
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-0">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Environmental assessment illustration"><path d="M10 20 C70 20 70 30 130 30 L130 55 C70 55 70 45 10 45 Z" fill="#4f8c70" opacity="0.75"/><path d="M10 45 C70 45 70 70 130 70 L130 85 C70 85 70 60 10 60 Z" fill="#5577b8" opacity="0.7"/><path d="M10 60 C70 60 70 95 130 95 L130 110 C70 110 70 100 10 100 Z" fill="#c0606b" opacity="0.7"/><path d="M130 30 C160 30 160 22 190 22 L190 60 C160 60 160 70 130 70 Z" fill="#4f8c70" opacity="0.45"/><path d="M130 85 C160 85 160 80 190 80 L190 110 C160 110 160 110 130 110 Z" fill="#c0606b" opacity="0.45"/><rect x="4" y="20" width="6" height="80" fill="#333"/><rect x="190" y="22" width="6" height="88" fill="#333"/></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Environmental assessment</span><span class="pf-skill-desc">LCA, MFA, footprinting, end-of-life</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-1">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Uncertainty &amp; statistics illustration"><rect x="12" y="104" width="12" height="6" fill="#8e5f91" opacity="0.8"/><rect x="27" y="98" width="12" height="12" fill="#8e5f91" opacity="0.8"/><rect x="42" y="88" width="12" height="22" fill="#8e5f91" opacity="0.8"/><rect x="57" y="72" width="12" height="38" fill="#8e5f91" opacity="0.8"/><rect x="72" y="52" width="12" height="58" fill="#8e5f91" opacity="0.8"/><rect x="87" y="32" width="12" height="78" fill="#8e5f91" opacity="0.8"/><rect x="102" y="22" width="12" height="88" fill="#8e5f91" opacity="0.8"/><rect x="117" y="30" width="12" height="80" fill="#8e5f91" opacity="0.8"/><rect x="132" y="48" width="12" height="62" fill="#8e5f91" opacity="0.8"/><rect x="147" y="68" width="12" height="42" fill="#8e5f91" opacity="0.8"/><rect x="162" y="84" width="12" height="26" fill="#8e5f91" opacity="0.8"/><rect x="177" y="96" width="12" height="14" fill="#8e5f91" opacity="0.8"/><path d="M12 106 C50 104 70 30 100 22 C130 30 150 104 190 106" fill="none" stroke="#333" stroke-width="2"/><line x1="66" y1="10" x2="66" y2="112" stroke="#c0606b" stroke-dasharray="3 3"/><line x1="146" y1="10" x2="146" y2="112" stroke="#c0606b" stroke-dasharray="3 3"/></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Uncertainty &amp; statistics</span><span class="pf-skill-desc">Monte Carlo, discernibility, sensitivity</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-2">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Systems thinking illustration"><rect x="18" y="45" width="56" height="30" rx="3" fill="none" stroke="#333" stroke-width="2"/><text x="46" y="64" font-size="11" text-anchor="middle" fill="#333">Stock</text><path d="M74 60 L126 60" stroke="#5577b8" stroke-width="5"/><path d="M120 52 L132 60 L120 68 Z" fill="#5577b8"/><rect x="132" y="45" width="56" height="30" rx="3" fill="none" stroke="#333" stroke-width="2"/><path d="M46 45 C46 10 160 10 160 45" fill="none" stroke="#8e5f91" stroke-width="2"/><path d="M155 40 L160 47 L165 40" fill="none" stroke="#8e5f91" stroke-width="2"/><text x="103" y="24" font-size="14" text-anchor="middle" fill="#8e5f91">R</text><path d="M160 75 C160 110 46 110 46 75" fill="none" stroke="#4f8c70" stroke-width="2"/><path d="M41 80 L46 73 L51 80" fill="none" stroke="#4f8c70" stroke-width="2"/><text x="103" y="106" font-size="14" text-anchor="middle" fill="#4f8c70">B</text></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Systems thinking</span><span class="pf-skill-desc">System dynamics, stock-and-flow, fleet turnover</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-3">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Data science &amp; ML illustration"><circle cx="30" cy="30" r="4" fill="#4f8c70" opacity="0.85"/><circle cx="42" cy="40" r="4" fill="#4f8c70" opacity="0.85"/><circle cx="25" cy="48" r="4" fill="#4f8c70" opacity="0.85"/><circle cx="50" cy="28" r="4" fill="#4f8c70" opacity="0.85"/><circle cx="38" cy="22" r="4" fill="#4f8c70" opacity="0.85"/><circle cx="120" cy="35" r="4" fill="#5577b8" opacity="0.85"/><circle cx="132" cy="25" r="4" fill="#5577b8" opacity="0.85"/><circle cx="140" cy="44" r="4" fill="#5577b8" opacity="0.85"/><circle cx="125" cy="50" r="4" fill="#5577b8" opacity="0.85"/><circle cx="150" cy="30" r="4" fill="#5577b8" opacity="0.85"/><circle cx="60" cy="85" r="4" fill="#c0606b" opacity="0.85"/><circle cx="75" cy="95" r="4" fill="#c0606b" opacity="0.85"/><circle cx="68" cy="78" r="4" fill="#c0606b" opacity="0.85"/><circle cx="85" cy="88" r="4" fill="#c0606b" opacity="0.85"/><circle cx="55" cy="100" r="4" fill="#c0606b" opacity="0.85"/><circle cx="150" cy="90" r="4" fill="#8e5f91" opacity="0.85"/><circle cx="165" cy="80" r="4" fill="#8e5f91" opacity="0.85"/><circle cx="158" cy="100" r="4" fill="#8e5f91" opacity="0.85"/><circle cx="172" cy="95" r="4" fill="#8e5f91" opacity="0.85"/><circle cx="145" cy="78" r="4" fill="#8e5f91" opacity="0.85"/><circle cx="38" cy="36" r="22" fill="none" stroke="#4f8c70" stroke-dasharray="3 3"/><circle cx="135" cy="37" r="24" fill="none" stroke="#5577b8" stroke-dasharray="3 3"/><circle cx="70" cy="90" r="22" fill="none" stroke="#c0606b" stroke-dasharray="3 3"/><circle cx="158" cy="89" r="20" fill="none" stroke="#8e5f91" stroke-dasharray="3 3"/></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Data science &amp; ML</span><span class="pf-skill-desc">Clustering, PCA, neural nets, Python</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-4">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Critical minerals &amp; supply risk illustration"><rect x="20" y="20" width="24" height="90" fill="#5577b8"/><rect x="20" y="20" width="24" height="62" fill="#c0606b"/><rect x="56" y="40" width="24" height="70" fill="#5577b8"/><rect x="56" y="40" width="24" height="31" fill="#c0606b"/><rect x="92" y="55" width="24" height="55" fill="#5577b8"/><rect x="92" y="55" width="24" height="33" fill="#c0606b"/><rect x="128" y="70" width="24" height="40" fill="#5577b8"/><rect x="128" y="70" width="24" height="12" fill="#c0606b"/><rect x="164" y="80" width="24" height="30" fill="#5577b8"/><rect x="164" y="80" width="24" height="15" fill="#c0606b"/><g font-size="10" fill="#333" text-anchor="middle"><text x="32" y="122">Ga</text><text x="68" y="122">Co</text><text x="104" y="122">W</text><text x="140" y="122">Ta</text><text x="176" y="122">Pd</text></g></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Critical minerals &amp; supply risk</span><span class="pf-skill-desc">Demand, concentration, vulnerability</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-5">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Economics &amp; decisions illustration"><rect x="10" y="52" width="16" height="16" fill="#333"/><path d="M26 60 L70 30 M26 60 L70 90" stroke="#333" stroke-width="2" fill="none"/><circle cx="78" cy="30" r="8" fill="#5577b8"/><circle cx="78" cy="90" r="8" fill="#5577b8"/><path d="M86 30 L150 15 M86 30 L150 45 M86 90 L150 75 M86 90 L150 105" stroke="#333" stroke-width="1.5" fill="none"/><g font-size="10" fill="#333"><text x="156" y="19">+12</text><text x="156" y="49">−3</text><text x="156" y="79">+5</text><text x="156" y="109">+4</text></g><polygon points="150,15 144,11 144,19" fill="#4f8c70"/><polygon points="150,45 144,41 144,49" fill="#c0606b"/></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Economics &amp; decisions</span><span class="pf-skill-desc">DCF, real options, decision trees</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-6">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Manufacturing &amp; Six Sigma illustration"><line x1="10" y1="28" x2="190" y2="28" stroke="#c0606b" stroke-dasharray="4 3"/><line x1="10" y1="92" x2="190" y2="92" stroke="#c0606b" stroke-dasharray="4 3"/><line x1="10" y1="60" x2="190" y2="60" stroke="#999"/><polyline points="15,62 35,50 55,70 75,55 95,66 115,45 135,72 155,58 175,64 190,52" fill="none" stroke="#5577b8" stroke-width="2"/><g fill="#5577b8"><circle cx="35" cy="50" r="3"/><circle cx="75" cy="55" r="3"/><circle cx="115" cy="45" r="3"/><circle cx="155" cy="58" r="3"/></g><text x="186" y="24" font-size="10" text-anchor="end" fill="#c0606b">UCL</text><text x="186" y="104" font-size="10" text-anchor="end" fill="#c0606b">LCL</text></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Manufacturing &amp; Six Sigma</span><span class="pf-skill-desc">DMAIC, process &amp; cost modeling</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-7">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Research writing illustration"><rect x="40" y="10" width="120" height="100" rx="3" fill="#fff" stroke="#333" stroke-width="1.5"/><g stroke="#bbb" stroke-width="3"><line x1="52" y1="24" x2="148" y2="24"/><line x1="52" y1="34" x2="130" y2="34"/></g><rect x="52" y="44" width="44" height="34" fill="#4f8c70" opacity="0.25"/><polyline points="54,74 64,64 74,68 84,54 94,50" fill="none" stroke="#4f8c70" stroke-width="2"/><g stroke="#ccc" stroke-width="2"><line x1="104" y1="48" x2="148" y2="48"/><line x1="104" y1="56" x2="148" y2="56"/><line x1="104" y1="64" x2="140" y2="64"/><line x1="104" y1="72" x2="146" y2="72"/><line x1="52" y1="88" x2="148" y2="88"/><line x1="52" y1="96" x2="120" y2="96"/></g></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Research writing</span><span class="pf-skill-desc">Papers, grants, figures, talks</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-8">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Teaching &amp; mentoring illustration"><rect x="20" y="12" width="160" height="70" rx="3" fill="#4f8c70" opacity="0.9"/><path d="M34 70 C60 70 70 26 100 24 C130 26 140 70 166 70" fill="none" stroke="#fff" stroke-width="2"/><text x="100" y="62" font-size="11" fill="#fff" text-anchor="middle">μ ± σ</text><g fill="#333"><circle cx="50" cy="100" r="7"/><circle cx="80" cy="100" r="7"/><circle cx="120" cy="100" r="7"/><circle cx="150" cy="100" r="7"/></g></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Teaching &amp; mentoring</span><span class="pf-skill-desc">Kaufman certificate, TA, mentoring</span></span>
+                </button>
+                <button type="button" class="pf-skill" aria-expanded="false" aria-controls="pf-skill-9">
+                  <span class="pf-skill-art"><svg width="180" height="113" viewBox="0 0 200 125" role="img" aria-label="Collaboration &amp; leadership illustration"><line x1="100" y1="60" x2="40" y2="30" stroke="#aaa" stroke-width="1.5"/><line x1="100" y1="60" x2="160" y2="28" stroke="#aaa" stroke-width="1.5"/><line x1="100" y1="60" x2="45" y2="95" stroke="#aaa" stroke-width="1.5"/><line x1="100" y1="60" x2="155" y2="95" stroke="#aaa" stroke-width="1.5"/><line x1="40" y1="30" x2="45" y2="95" stroke="#aaa" stroke-width="1.5"/><line x1="160" y1="28" x2="155" y2="95" stroke="#aaa" stroke-width="1.5"/><line x1="100" y1="60" x2="100" y2="15" stroke="#aaa" stroke-width="1.5"/><circle cx="100" cy="60" r="14" fill="#333"/><circle cx="40" cy="30" r="9" fill="#4f8c70"/><circle cx="160" cy="28" r="9" fill="#5577b8"/><circle cx="45" cy="95" r="9" fill="#c0606b"/><circle cx="155" cy="95" r="9" fill="#8e5f91"/><circle cx="100" cy="15" r="7" fill="#4f8c70"/></svg></span>
+                  <span class="pf-skill-body"><span class="pf-skill-title">Collaboration &amp; leadership</span><span class="pf-skill-desc">Industry partners, panels, teams</span></span>
+                </button>
+              </div>
+              <div class="pf-skill-panels" hidden>
+                <div class="pf-skill-panel" id="pf-skill-0" hidden>
                   <h4>Environmental &amp; Sustainability Assessment</h4>
                   <ul>
-	                <li>
-	                  Life Cycle Assessment (LCA): Goal and scope definition, functional unit selection, system boundary setting, inventory data compilation, impact assessment, interpretation, sensitivity analysis, scenario modeling; 
-						LCA for electronics, materials systems, manufacturing, and organizational carbon footprints.
-	                </li>
-					<li>
-	                  Uncertainty Analysis in LCA: Monte Carlo simulation, parameter uncertainty handling, data quality assessment (Pedigree matrix), analytic and stochastic propagation of uncertainty, variance decomposition.
-	                </li>
-					<li>
-	                  Material Flow Analysis (MFA): Mass-balance modeling, stock/flow quantification, dynamic MFA (inflow- and stock-driven), material intensity modeling, Weibull-based lifetime and end-of-life outflow modeling, waste management and dematerialization strategies.
-	                </li>
-					<li>
-	                  Statistics for LCA &amp; Comparative Assertions: Discernibility analysis under uncertainty (NHST, modified NHST, overlap area, false signal rating, impact category relevance); correlation and regression between product attributes and impacts; parametric and streamlined LCA (e.g., server and IC embodied carbon from die area, yield, and fab scope 1/2/3 data).
-	                </li>
-					<li>
-	                  Environmental Footprint Modeling: Ecological footprint analysis, land-use footprints, scope 1–3 carbon accounting, eco-audits based on Ashby methodologies.
-	                </li>
-					<li>
-	                  Energy & Climate Systems Modeling: Carbon budgets, planetary boundaries framework, climate scenario development using models like En-ROADS; mapping technology and policy pathways to sustainability transitions.
-	                </li>
-					<li>
-	                  Power Systems Optimization: Economic dispatch, deterministic and stochastic unit commitment, hydro-thermal coordination, generation and transmission expansion planning (GenX, openTEPES), microgrid scheduling, and demand-side flexibility for decarbonization.
-	                </li>
-					<li>
-	                  End-of-Life & Circularity Assessment: Product EOL modeling, recycling rates & constraints (Dahmus & Gutowski), materials recovery processes, substitution strategies, circular materials systems.
-	                </li>
-	              </ul>
-                </section>
-                <section>
+                    <li>Life Cycle Assessment (LCA): Goal and scope definition, functional unit selection, system boundary setting, inventory data compilation, impact assessment, interpretation, sensitivity analysis, scenario modeling; LCA for electronics, materials systems, manufacturing, and organizational carbon footprints.</li>
+                    <li>Material Flow Analysis (MFA): Mass-balance modeling, stock/flow quantification, dynamic MFA (inflow- and stock-driven), material intensity modeling, Weibull-based lifetime and end-of-life outflow modeling, waste management and dematerialization strategies.</li>
+                    <li>Environmental Footprint Modeling: Ecological footprint analysis, land-use footprints, scope 1–3 carbon accounting, eco-audits based on Ashby methodologies.</li>
+                    <li>Energy & Climate Systems Modeling: Carbon budgets, planetary boundaries framework, climate scenario development using models like En-ROADS; mapping technology and policy pathways to sustainability transitions.</li>
+                    <li>Power Systems Optimization: Economic dispatch, deterministic and stochastic unit commitment, hydro-thermal coordination, generation and transmission expansion planning (GenX, openTEPES), microgrid scheduling, and demand-side flexibility for decarbonization.</li>
+                    <li>End-of-Life & Circularity Assessment: Product EOL modeling, recycling rates & constraints (Dahmus & Gutowski), materials recovery processes, substitution strategies, circular materials systems.</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-1" hidden>
+                  <h4>Uncertainty &amp; Statistics</h4>
+                  <ul>
+                    <li>Uncertainty Analysis in LCA: Monte Carlo simulation, parameter uncertainty handling, data quality assessment (Pedigree matrix), analytic and stochastic propagation of uncertainty, variance decomposition.</li>
+                    <li>Statistics for LCA &amp; Comparative Assertions: Discernibility analysis under uncertainty (NHST, modified NHST, overlap area, false signal rating, impact category relevance); correlation and regression between product attributes and impacts; parametric and streamlined LCA (e.g., server and IC embodied carbon from die area, yield, and fab scope 1/2/3 data).</li>
+                    <li>Probabilistic &amp; Risk Modeling: Monte Carlo uncertainty propagation, distribution fitting, survival/lifetime (Weibull) analysis, correlation and sensitivity analysis, parametric sweeps.</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-2" hidden>
                   <h4>Systems Thinking &amp; System Dynamics</h4>
                   <ul>
-	                <li>
-	                  Dynamic Systems Modeling: Stock-and-flow diagrams, causal loop diagrams, system boundary definition, dynamic hypothesis formulation.
-	                </li>
-					<li>
-	                  Simulation Modeling: Building, calibrating, and validating system dynamics models (Vensim); sensitivity analysis; scenario exploration; management flight simulators.
-	                </li>
-					<li>
-	                  Complex Systems Analysis: Feedback loops, delay structures, reinforcing/balancing dynamics, nonlinearities, diffusion of innovations, rebound effects, market growth/maturity cycles.
-	                </li>
-					<li>
-	                  Policy & Strategy Modeling: Designing and evaluating sustainability interventions in complex social-ecological systems; corporate sustainability strategy modeling; supply chain and operations dynamics.
-	                </li>
-					<li>
-	                  Fleet &amp; Stock Turnover Modeling: Vintage-based fleet replacement models with demand-driven capacity, age-based retirement, and procurement-policy scenarios (applied to data center server refresh).
-	                </li>
-	              </ul>
-                </section>
-                <section>
-                  <h4>Manufacturing Systems, Processes &amp; Six Sigma</h4>
-                  <ul>
-					<li>
-	                  Six Sigma (Green Belt certified, MIT 3.37): DMAIC methodology (Define, Measure, Analyze, Improve, Control), root cause analysis, defect/yield modeling, Pareto & fishbone analysis, statistical process control (SPC), design of experiments (DOE).
-	                </li>
-					<li>
-	                  Process Modeling &amp; Cost Analysis: Cost of Ownership modeling, process capability evaluation, line balancing, throughput/yield modeling, factory flow optimization.
-					<li>
-	                  Semiconductor Manufacturing: Wafer handling/cleaning, contamination control, lithography & etch, chemical vapor deposition (CVD), furnace diffusion, metrics for environmental footprint of fabs.
-	                </li>
-					<li>
-	                  Sustainable Manufacturing: Process-based environmental footprinting of fabs, chemical waste reduction, sustainable process-rule development, energy & resource intensity mapping of semiconductor and high-tech manufacturing flows.
-	                </li>
-	              </ul>
-                </section>
-				<section>
+                    <li>Dynamic Systems Modeling: Stock-and-flow diagrams, causal loop diagrams, system boundary definition, dynamic hypothesis formulation.</li>
+                    <li>Simulation Modeling: Building, calibrating, and validating system dynamics models (Vensim); sensitivity analysis; scenario exploration; management flight simulators.</li>
+                    <li>Complex Systems Analysis: Feedback loops, delay structures, reinforcing/balancing dynamics, nonlinearities, diffusion of innovations, rebound effects, market growth/maturity cycles.</li>
+                    <li>Policy & Strategy Modeling: Designing and evaluating sustainability interventions in complex social-ecological systems; corporate sustainability strategy modeling; supply chain and operations dynamics.</li>
+                    <li>Fleet &amp; Stock Turnover Modeling: Vintage-based fleet replacement models with demand-driven capacity, age-based retirement, and procurement-policy scenarios (applied to data center server refresh).</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-3" hidden>
                   <h4>Data Science, Machine Learning & Quantitative Methods</h4>
                   <ul>
-	                <li>
-	                  Programming & Tools: Python (NumPy, Pandas, SciPy, scikit-learn, PyTorch, Matplotlib), MATLAB, GAMS, Excel/@Risk, Vensim, C/C++, SQL, JavaScript, LaTeX.
-	                </li>
-					<li>
-	                  Supervised Learning &amp; Neural Networks: Regression, classification, ensemble methods, nonlinear models, backpropagation, data-specific architectures (CNNs, GNNs, sequence models).
-	                </li>
-					<li>
-	                  Unsupervised Learning: Clustering (k-means), dimensionality reduction (PCA), density estimation; e.g., environmental-burden archetypes of ~950 US data centers from WRI Aqueduct, EPA eGRID, and CDC EJI data.
-	                </li>
-					<li>
-	                  Structured & Spatiotemporal Modeling: Models for temporal patterns, spatial datasets, graph-based structures.
-	                </li>
-					<li>
-	                  ML + Optimization: Decision-making under uncertainty, hybrid ML–physical models, reinforcement learning fundamentals.
-	                </li>
-					<li>
-	                  Generative Modeling: Diffusion models (DDPM) for weather generation, generative processes, and uncertainty quantification for predictive modeling.
-	                </li>
-					<li>
-	                  Interpretability & Fairness: Explainable ML (SHAP, LIME) and fairness diagnostics in sustainability-focused ML pipelines.
-	                </li>
-					<li>
-	                  Data Handling: Feature engineering, exploratory data analysis, statistical inference, model validation.
-	                </li>
-					<li>
-	                  Econometrics &amp; Demand Modeling: Linear regression for cross-sectional and time-series data, hypothesis testing, discrete choice models (multinomial logit, nested/MEV, logit mixture), revealed and stated preference data, sampling design, aggregate forecasting, iterative proportional fitting, Bayesian estimation.
-	                </li>
-					<li>
-	                  Probabilistic &amp; Risk Modeling: Monte Carlo uncertainty propagation, distribution fitting, survival/lifetime (Weibull) analysis, correlation and sensitivity analysis, parametric sweeps.
-	                </li>
-					<li>
-	                  Experimental Data &amp; Visualization: Empirical server power measurement on cloud testbeds (Chameleon Cloud) and power–utilization curve fitting; Sankey diagrams and publication-quality figures.
-	                </li>
-	              </ul>
-                </section>
-				<section>
-                  <h4>Economics, Decision Analysis & Sustainability Strategy</h4>
-                  <ul>
-	                <li>
-	                  Discounted Cash Flow (DCF) & Cost Modeling: NPV, IRR, sensitivity analysis, risk-adjusted valuation for long-term sustainability investments.
-	                </li>
-					<li>
-	                  Flexibility Analysis & Real Options in Engineering: Identifying and valuing strategic flexibility to mitigate downside risk and enable adaptation to uncertain futures.
-	                </li>
-					<li>
-	                  Uncertainty & Risk Analysis: Probability distributions, spreadsheet Monte Carlo simulation, scenario modeling, variance analysis, flaw of averages, decision-making under uncertainty.
-	                </li>
-					<li>
-	                  Decision Analysis: Decision trees, value of waiting and learning, multi-criteria risk–reward trade-offs, learning curves vs. economies of scale in capacity planning.
-	                </li>
-					<li>
-	                  Sustainable Business Strategy: Applying PROMISE framework (Vision, Forecasting, Baselining, Implementation, Leadership) for organizational sustainability transformation.
-	                </li>
-					<li>
-	                  Corporate Climate & ESG Strategy: Materiality assessment, SASB standards, science-based target setting (SBTi), capital market sustainability expectations, non-market strategy & policy engagement.
-	                </li>
-	              </ul>
-                </section>
-				<section>
+                    <li>Programming & Tools: Python (NumPy, Pandas, SciPy, scikit-learn, PyTorch, Matplotlib), MATLAB, GAMS, Excel/@Risk, Vensim, C/C++, SQL, JavaScript, LaTeX.</li>
+                    <li>Supervised Learning &amp; Neural Networks: Regression, classification, ensemble methods, nonlinear models, backpropagation, data-specific architectures (CNNs, GNNs, sequence models).</li>
+                    <li>Unsupervised Learning: Clustering (k-means), dimensionality reduction (PCA), density estimation; e.g., environmental-burden archetypes of ~950 US data centers from WRI Aqueduct, EPA eGRID, and CDC EJI data.</li>
+                    <li>Structured & Spatiotemporal Modeling: Models for temporal patterns, spatial datasets, graph-based structures.</li>
+                    <li>ML + Optimization: Decision-making under uncertainty, hybrid ML–physical models, reinforcement learning fundamentals.</li>
+                    <li>Generative Modeling: Diffusion models (DDPM) for weather generation, generative processes, and uncertainty quantification for predictive modeling.</li>
+                    <li>Interpretability & Fairness: Explainable ML (SHAP, LIME) and fairness diagnostics in sustainability-focused ML pipelines.</li>
+                    <li>Data Handling: Feature engineering, exploratory data analysis, statistical inference, model validation.</li>
+                    <li>Econometrics &amp; Demand Modeling: Linear regression for cross-sectional and time-series data, hypothesis testing, discrete choice models (multinomial logit, nested/MEV, logit mixture), revealed and stated preference data, sampling design, aggregate forecasting, iterative proportional fitting, Bayesian estimation.</li>
+                    <li>Experimental Data &amp; Visualization: Empirical server power measurement on cloud testbeds (Chameleon Cloud) and power–utilization curve fitting; Sankey diagrams and publication-quality figures.</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-4" hidden>
                   <h4>Critical Minerals, Supply Risk &amp; Hybrid Modeling</h4>
                   <ul>
                     <li>Bottom-up to top-down integration: Reconciling process- and component-level inventories with industry, market, and trade statistics; hybrid models that scale engineering detail to system-level estimates.</li>
@@ -751,8 +849,28 @@
                     <li>Supply risk and vulnerability assessment: Exposure-based supply risk frameworks, criticality assessment (supply risk vs. vulnerability to disruption), supply concentration and import reliance (USGS), and comparison across technology nodes and processes.</li>
                     <li>Recovery and circularity scenarios: Critical mineral recovery potential from end-of-life hardware, recycling constraints, and substitution strategies.</li>
                   </ul>
-                </section>
-				<section>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-5" hidden>
+                  <h4>Economics, Decision Analysis & Sustainability Strategy</h4>
+                  <ul>
+                    <li>Discounted Cash Flow (DCF) & Cost Modeling: NPV, IRR, sensitivity analysis, risk-adjusted valuation for long-term sustainability investments.</li>
+                    <li>Flexibility Analysis & Real Options in Engineering: Identifying and valuing strategic flexibility to mitigate downside risk and enable adaptation to uncertain futures.</li>
+                    <li>Uncertainty & Risk Analysis: Probability distributions, spreadsheet Monte Carlo simulation, scenario modeling, variance analysis, flaw of averages, decision-making under uncertainty.</li>
+                    <li>Decision Analysis: Decision trees, value of waiting and learning, multi-criteria risk–reward trade-offs, learning curves vs. economies of scale in capacity planning.</li>
+                    <li>Sustainable Business Strategy: Applying PROMISE framework (Vision, Forecasting, Baselining, Implementation, Leadership) for organizational sustainability transformation.</li>
+                    <li>Corporate Climate & ESG Strategy: Materiality assessment, SASB standards, science-based target setting (SBTi), capital market sustainability expectations, non-market strategy & policy engagement.</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-6" hidden>
+                  <h4>Manufacturing Systems, Processes &amp; Six Sigma</h4>
+                  <ul>
+                    <li>Six Sigma (Green Belt certified, MIT 3.37): DMAIC methodology (Define, Measure, Analyze, Improve, Control), root cause analysis, defect/yield modeling, Pareto & fishbone analysis, statistical process control (SPC), design of experiments (DOE).</li>
+                    <li>Process Modeling &amp; Cost Analysis: Cost of Ownership modeling, process capability evaluation, line balancing, throughput/yield modeling, factory flow optimization.</li>
+                    <li>Semiconductor Manufacturing: Wafer handling/cleaning, contamination control, lithography & etch, chemical vapor deposition (CVD), furnace diffusion, metrics for environmental footprint of fabs.</li>
+                    <li>Sustainable Manufacturing: Process-based environmental footprinting of fabs, chemical waste reduction, sustainable process-rule development, energy & resource intensity mapping of semiconductor and high-tech manufacturing flows.</li>
+                  </ul>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-7" hidden>
                   <h4>Research Writing &amp; Communication</h4>
                   <ul>
                     <li>Structured research writing: Manuscripts, thesis chapters, and technical reports built around a clear argument: framing the question, the gap, the method, and the takeaway.</li>
@@ -760,16 +878,16 @@
                     <li>Scientific storytelling &amp; visualization: Conference talks and posters for academic, industry, and policy audiences; slide design; clear figures including Sankey diagrams and uncertainty plots.</li>
                     <li>Editing &amp; feedback: Giving concise, constructive critique on drafts, thesis plans, and presentations for peers and students.</li>
                   </ul>
-                </section>
-				<section>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-8" hidden>
                   <h4>Teaching &amp; Mentoring</h4>
                   <ul>
                     <li>Evidence-based teaching: Kaufman Teaching Certificate (MIT Teaching + Learning Lab, 2025); learning objectives, active learning, inclusive teaching.</li>
                     <li>Course support and lecturing: TA for Industrial Ecology of Materials; guest lecture on uncertainty analysis in LCA; lab sessions and grading across three computational courses at IIT Madras.</li>
                     <li>Mentoring: Guiding students on case-study projects; mentoring 25+ undergraduates into research; eight years of volunteer language teaching.</li>
                   </ul>
-                </section>
-				<section>
+                </div>
+                <div class="pf-skill-panel" id="pf-skill-9" hidden>
                   <h4>Collaboration, Leadership &amp; Facilitation</h4>
                   <ul>
                     <li>Cross-sector collaboration: Working with academic and industry partners on data gaps in ICT footprinting; industry-facing methodology development (PAIA).</li>
@@ -778,24 +896,24 @@
                     <li>Negotiation &amp; mutual gains: Preparation and strategy using Verdini’s <em>Winning Together</em>; value creation in multi-party sustainability negotiations.</li>
                     <li>Event and team coordination: Planning and running events end-to-end; leading volunteer teams; sponsorship outreach.</li>
                   </ul>
-                </section>
-				<section>
-                  <h4>Languages</h4>
-                  <ul>
-                    <li>Kannada (native); English, Sanskrit, and Hindi (proficient); Tamil and Telugu (elementary).</li>
-                  </ul>
-                </section>
+                </div>
               </div>
+              <div class="pf-languages">
+                <svg width="200" height="60" viewBox="0 25 200 90" aria-hidden="true"><g font-size="34" text-anchor="middle" font-family="serif"><text x="40" y="55" fill="#4f8c70">ಕ</text><text x="100" y="55" fill="#c0606b">अ</text><text x="160" y="55" fill="#5577b8">A</text><text x="70" y="105" fill="#8e5f91">த</text><text x="130" y="105" fill="#333">తె</text></g></svg>
+                <p><strong>Languages:</strong> English (native) · Kannada (near-native) · Hindi (proficient) · Sanskrit (intermediate) · Tamil, Telugu (elementary)</p>
+              </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Awards & Certifications -->
-          <section id="recognition" class="wrapper style1">
+          <section id="recognition" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Awards &amp; Certifications</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Awards &amp; Certifications</h3></summary>
+                <div class="pf-collapse-body">
               <div class="features">
                 <section>
                   <h4>Fellowships &amp; Awards</h4>
@@ -818,16 +936,25 @@
                   </ul>
                 </section>
               </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
           <!-- Leadership & Service -->
-          <section id="leadership" class="wrapper style1">
+          <section id="leadership" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Leadership &amp; Service</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Leadership &amp; Service</h3></summary>
+                <div class="pf-collapse-body">
+
+              <h4>MIT Energy Conference (MITEC) 2027</h4>
+              Content Director
+              <ul>
+                <li>Leading the panel “Who Pays for the AI Power Build-Out?”: when hyperscalers need gigawatts fast, who should pay for new generation and grid upgrades: the data center, the generator or the ratepayer?</li>
+                <li>Identifying and recruiting speakers and running outreach for the panel.</li>
+              </ul>
 
               <h4>Path of Professorship, MIT</h4>
               Student Volunteer, Nov 2025
@@ -861,16 +988,18 @@
               <ul>
                 <li>Proposed an outreach plan for educational startups; finalist among 200+ teams in the business case study event.</li>
               </ul>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
 
 	  <!-- Courses -->
-          <section id="courses" class="wrapper style1">
+          <section id="courses" class="wrapper style1 pf-section">
             <div class="inner">
-              <header class="major">
-                <h3>Courses</h3>
-              </header>
+              <details class="pf-collapse">
+                <summary><h3>Courses</h3></summary>
+                <div class="pf-collapse-body">
               <div class="features">
                 <section>
 					<h4>Sustainability, Industrial Ecology &amp; Environmental Systems</h4>
@@ -886,7 +1015,7 @@
 					<ul>
 					  <li><a href="https://catalog.mit.edu/search/?search=15.873">15.873 – System Dynamics for Business &amp; Policy</a></li>
 					  <li><a href="https://catalog.mit.edu/search/?search=IDS.333">IDS.333 – System Design and Management for a Changing World: Tools</a></li>
-					  <li><a href="https://catalog.mit.edu/search/?search=IDS.334">IDS.334 – System Design and Management for a Changing World: Projects</a> <em>(Fall 2026)</em></li>
+					  <li><a href="https://catalog.mit.edu/search/?search=IDS.334">IDS.334 – System Design and Management for a Changing World: Projects</a> <em>(Listener)</em></li>
 					</ul>
 
 					<h4>Machine Learning, Econometrics &amp; Computation</h4>
@@ -903,7 +1032,7 @@
 
 					<h4>Innovation &amp; Entrepreneurship</h4>
 					<ul>
-					  <li><a href="https://catalog.mit.edu/search/?search=15.366">15.366 – Climate &amp; Energy Ventures</a> <em>(Fall 2026)</em></li>
+					  <li><a href="https://catalog.mit.edu/search/?search=15.366">15.366 – Climate &amp; Energy Ventures</a></li>
 					</ul>
 
 					<h4>Policy &amp; Law</h4>
@@ -935,6 +1064,8 @@
                 </section>
                 
               </div>
+              </div>
+              </details>
             </div>
 			  <hr class="major" />
           </section>
@@ -967,6 +1098,7 @@
     <script src="assets/js/breakpoints.min.js"></script>
     <script src="assets/js/util.js"></script>
     <script src="assets/js/main.js"></script>
+    <script src="assets/js/portfolio.js"></script>
 
   </body>
 </html>
